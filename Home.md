@@ -7,7 +7,7 @@
 * Simplify framework code, avoiding string templates which are in my perspective harder to maintain and manage.
 ### Cons and Drawbacks
 * Versioning of standards on bytecode generation. JPA belongs to J2EE standard and in future API versioning must be adopted for backward/forward compatibility.
-* Sophistication of code, code is beyond the simple, since bytebuddy is not a trivial library, the component has a large object model, the learning curve takes some time.
-* The time dedicated for the development in future will be reduced (i really hope that) for now its a full time dedication but my expectation is that other projects appear (lucrative projects), current project is a research experiment that could lead to a product development if sponsored.
+* Sophistication of code, code is beyond the simple, since bytebuddy is not a trivial library, the component has a large object model and, the learning curve (of bytebuddy) takes some time.
+* The time dedicated for the development in future will be reduced (i really hope so) for now its a full time dedication but my expectation is that other projects appear (lucrative projects), current project is a research experiment that could lead to a product development if sponsored.
 
 
