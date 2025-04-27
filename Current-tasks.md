@@ -7,3 +7,4 @@
 * Configure Maven xml file to properly manage SCM and when ready for release deploy on maven central.
 * (Done) Implement the interface IResultSaver from vineflower to generate the source file from the bytecode.
 * (In Progress) Remove dependency over nanotek support libraries, to provide a model "free of libraries" except those which are required to integrate on ORM environment.
+* Externalize package name configuration as a maven property to provide means for customization of package naming.
