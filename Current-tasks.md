@@ -13,4 +13,4 @@
 * Evaluate is it`s possible to combine the plugin execution with spring-format (elevates the quality of source code style).
 * Define how to identify "business keys" and how to generate  hashCode ,equals and toString methods.
 * Evaluate how to generate SpringData find-Methods to offer as a autogeneration of such methods.
-
+* Repackage project to new namespace required for sonatype maven central if necessary
