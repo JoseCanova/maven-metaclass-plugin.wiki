@@ -1,4 +1,5 @@
 ##### Plugin configuration parameters
+* A plugin configuration sample can be found at [metaclass dataservice](https://github.com/JoseCanova/metaclass-dataservice/blob/main/README.md)
 * Plugin execution phase [GENERATE_SOURCES](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html) current goal "generate" will be the main goal of the plugin, it was tested with a base json file and seems that fit's well.
 * Parameter fileLocation(string): used when a metaclass json file is provided instead of a database metadata crawling, default value is empty.
 * Parameter generateSources(boolean): instructs the plugin to generate sources files to be compiled, in such case the class file will not be saved in the output classes directory. default value is false.
