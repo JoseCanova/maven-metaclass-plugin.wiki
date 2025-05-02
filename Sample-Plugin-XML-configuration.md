@@ -1,4 +1,4 @@
-`<plugin>
+<plugin>
             <groupId>org.nanotek</groupId>
             <artifactId>metaclass.plugin</artifactId>
             <version>0.0.1-SNAPSHOT</version>
@@ -41,4 +41,4 @@
                      </configuration>
                 </execution>
             </executions>
-        </plugin>`
+        </plugin>
