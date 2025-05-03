@@ -1,6 +1,5 @@
 #### Current tasks for the project
-* (Done) Define the base configuration properties for the plugin. 
-* (Done) Migrate the [schema-metaclass](https://github.com/JoseCanova/schema-metaclass) project to a new "component (which means new service structure)" independent from springboot framework. The plugin component dependencies need to be evaluated on how is managed by maven.
+* Evaluate the use of "[lombok](https://projectlombok.org/) annotations" using "field definition" strategy instead of "property definition" strategy on bytebuddy.
 * (In Progress) Evaluate which libraries shall be adopted and if maven-shade-plugin fits well on repackaging internal plugin dependencies to simplify management and deployment on other environments.
 * (Done) Generate in the correct package structure the bytecode classes. 
 * (Done)Define property for custom package structure. JPA Source code done, Spring Repository Source Code still in progress.  
