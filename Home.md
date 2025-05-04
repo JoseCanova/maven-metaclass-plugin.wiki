@@ -5,6 +5,7 @@
 ### The reason for adoption of "bytecode generation" strategy
 * The initial purpose were generate just the compiled class file but, initial tests with reverse engineering of the bytecode file shown that is feasible provide also the java file so,the plugin will offer in the configuration the alternative to generate the source file too or, just the source file. 
 * Simplify maven plugin coding, avoiding string templates which are in my perspective harder to maintain and manage.
+* Another advantage to adopt ByteBuddy is the detailed annotation definition that permits to test the ORM implementation on it's adherence on specification (J2EE specification).
 ### Cons and Drawbacks
 * Versioning of standards on bytecode generation. JPA belongs to J2EE standard and in future API versioning must be adopted for backward/forward compatibility.
 * Sophistication of code, code is beyond the simple, since bytebuddy is not a trivial library, the component has a large object model and, the learning curve (of bytebuddy) takes some time.
